@@ -1,0 +1,387 @@
+/* Design for app.py, taken from our Figma design (code/src/index.css).
+   Colors: cream background, red (#c43c32) and teal (#1f6264) accents. */
+
+@import url("https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&family=Nunito:wght@400;600;700;800&display=swap");
+
+
+/* ---------- Whole page ---------- */
+
+.stApp {
+    color: #20201e;
+    background-color: #f2eee5;
+    background-image: radial-gradient(rgba(43, 40, 35, 0.08) 0.55px, transparent 0.55px);
+    background-size: 7px 7px;
+    font-family: "Nunito", "Gowun Dodum", sans-serif;
+}
+
+/* Hide Streamlit's own top bar */
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 860px;
+    padding-top: 2.5rem;
+}
+
+
+/* ---------- Logo bar ---------- */
+
+.site-header {
+    display: flex;
+    height: 76px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(48, 45, 39, 0.15);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand-seal {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    margin-right: 11px;
+    place-items: center;
+    border-radius: 4px 4px 10px 4px;
+    color: #fff9ed;
+    background: #c83b32;
+    font-family: "Jua", sans-serif;
+    font-size: 20px;
+}
+
+.brand-name {
+    font-family: "Jua", sans-serif;
+    font-size: 24px;
+}
+
+.brand-tag {
+    margin-left: 14px;
+    padding-left: 14px;
+    border-left: 1px solid rgba(40, 40, 38, 0.2);
+    color: #857d70;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.header-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #777064;
+    font-size: 11px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #1d7371;
+    box-shadow: 0 0 0 4px rgba(29, 115, 113, 0.1);
+}
+
+
+/* ---------- Big title ---------- */
+
+.hero {
+    padding: 40px 0 28px;
+    text-align: center;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #a33b32;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+}
+
+.eyebrow span {
+    width: 18px;
+    height: 2px;
+    background: #a33b32;
+}
+
+.hero h1 {
+    margin: 13px 0 14px;
+    padding: 0;
+    color: #242421;
+    font-family: "Jua", sans-serif;
+    font-size: clamp(34px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.18;
+}
+
+.hero h1 em {
+    color: #c43c32;
+    font-style: normal;
+}
+
+.hero p {
+    margin: 0;
+    color: #777064;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+
+/* ---------- Chat card ---------- */
+
+/* st.container(key="chat_card") gets the class "st-key-chat_card" */
+.st-key-chat_card {
+    gap: 0;
+    padding-bottom: 14px;
+    overflow: hidden;
+    border: 1px solid #d7d0c3;
+    border-radius: 5px 5px 15px 15px;
+    background: rgba(255, 253, 248, 0.92);
+    box-shadow: 0 22px 70px rgba(70, 58, 41, 0.13);
+}
+
+/* Colored stripe on top of the card */
+.ornament {
+    height: 5px;
+    background: repeating-linear-gradient(
+        90deg,
+        #b53730 0 28px,
+        #e3b94b 28px 38px,
+        #215e68 38px 66px,
+        #2e3030 66px 72px
+    );
+}
+
+.chat-header {
+    display: flex;
+    margin-bottom: 20px;
+    padding: 14px 24px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e6e0d7;
+    background: #faf8f2;
+}
+
+.bot-identity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bot-identity strong,
+.bot-identity small {
+    display: block;
+}
+
+.bot-identity strong {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+}
+
+.bot-identity small {
+    color: #898174;
+    font-size: 12px;
+}
+
+.bot-avatar,
+.mini-avatar,
+.user-avatar {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+    color: #fdf9ee;
+    font-family: "Jua", sans-serif;
+}
+
+.bot-avatar {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #1f6264;
+    font-size: 19px;
+}
+
+/* Small red dot on the bot's avatar */
+.bot-avatar i {
+    position: absolute;
+    right: -1px;
+    bottom: 1px;
+    width: 11px;
+    height: 11px;
+    border: 2px solid #fffdf8;
+    border-radius: 50%;
+    background: #c43c32;
+}
+
+.live-pill {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 9px;
+    border: 1px solid #d9d3c8;
+    border-radius: 20px;
+    color: #777064;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.live-pill span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #1b7974;
+}
+
+
+/* ---------- Chat bubbles ---------- */
+
+.message-row {
+    display: flex;
+    max-width: 92%;
+    margin: 0 25px 6px;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.user-row {
+    margin-left: auto;
+    justify-content: flex-end;
+}
+
+.mini-avatar,
+.user-avatar {
+    width: 29px;
+    height: 29px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.mini-avatar {
+    background: #1f6264;
+}
+
+.user-avatar {
+    background: #b83c34;
+}
+
+.bot-bubble,
+.user-bubble {
+    padding: 13px 16px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.bot-bubble {
+    border: 1px solid #e3ddd2;
+    border-radius: 2px 14px 14px 14px;
+    color: #4f4a42;
+    background: #f7f4ed;
+}
+
+.user-bubble {
+    border-radius: 14px 2px 14px 14px;
+    color: #fffaf0;
+    background: #2d6f70;
+}
+
+
+/* ---------- Suggestion buttons ---------- */
+
+.st-key-chat_card [data-testid="stCaptionContainer"] {
+    margin: 10px 25px 0;
+    padding-top: 12px;
+    border-top: 1px solid #e7e1d8;
+}
+
+.st-key-chat_card [data-testid="stHorizontalBlock"] {
+    padding: 0 25px;
+}
+
+.st-key-chat_card button {
+    border: 1px solid #d9d1c4;
+    border-radius: 20px;
+    color: #57534c;
+    background: #fffdf9;
+    font-family: "Gowun Dodum", sans-serif;
+}
+
+.st-key-chat_card button:hover {
+    border-color: #b83c34;
+    color: #a4322b;
+    background: #fff7f2;
+}
+
+
+/* ---------- Text box at the bottom ---------- */
+
+[data-testid="stBottom"] > div {
+    background: #f2eee5;
+}
+
+[data-testid="stChatInput"] > div {
+    border: 1px solid #cbc3b7;
+    border-radius: 4px 14px 14px 14px;
+    background: #fff;
+}
+
+[data-testid="stChatInputSubmitButton"] {
+    color: #fff;
+    background: #bd3d34;
+}
+
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #91897c;
+}
+
+.site-footer span {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+}
+
+.site-footer p {
+    margin: 0;
+    font-family: "Jua", sans-serif;
+    font-size: 11px;
+}
+
+.footer-line {
+    width: 65px;
+    height: 1px;
+    background: #d4ccbf;
+}
+
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 640px) {
+    .brand-tag,
+    .header-note {
+        display: none;
+    }
+
+    .message-row {
+        max-width: 98%;
+        margin: 0 12px 6px;
+    }
+
+    .user-row {
+        margin-left: auto;
+    }
+}
