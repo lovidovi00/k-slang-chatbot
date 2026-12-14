@@ -1,0 +1,121 @@
+slang,input_type,typed,step,first_try,all_tries,top1_correct,top6_correct
+킹받네,korean,킹받네,csv,킹받네,킹받네,True,True
+킹받네,official,kingbanne,csv,킹받네,킹받네,True,True
+킹받네,informal,kingbadne,csv,킹받네,킹받네,True,True
+갑분싸,korean,갑분싸,csv,갑분싸,갑분싸,True,True
+갑분싸,official,gapbunssa,csv,갑분싸,갑분싸,True,True
+갑분싸,informal,gabboonssa,csv,갑분싸,갑분싸,True,True
+억까,korean,억까,csv,억까,억까,True,True
+억까,official,eokka,csv,억까,억까,True,True
+억까,informal,okka,csv,억까,억까,True,True
+별다줄,korean,별다줄,csv,별다줄,별다줄,True,True
+별다줄,official,byeoldajul,csv,별다줄,별다줄,True,True
+별다줄,informal,byuldajul,csv,별다줄,별다줄,True,True
+대박,korean,대박,as typed,대박,대박,True,True
+대박,official,daebak,guess,대박,대박 다에박 댑악 다애박 다엡악 다앱악,True,True
+대박,informal,debak,guess,데박,데박 대박 뎁악 댑악,False,True
+헐,korean,헐,as typed,헐,헐,True,True
+헐,official,heol,csv,ㄹㅇ,ㄹㅇ,False,False
+헐,informal,hul,guess,훌,훌 흘 헐,False,True
+짱,korean,짱,as typed,짱,짱,True,True
+짱,official,jjang,guess,짱,짱,True,True
+짱,informal,zzang,guess,,,False,False
+꿀잼,korean,꿀잼,as typed,꿀잼,꿀잼,True,True
+꿀잼,official,kkuljaem,guess,꿀잼,꿀잼 끌잼 꿀자엠 꿀자앰 끌자엠 꼄잼,True,True
+꿀잼,informal,ggulzam,guess,,,False,False
+노잼,korean,노잼,as typed,노잼,노잼,True,True
+노잼,official,nojaem,guess,노잼,노잼 너잼 노자엠 노자앰 너자엠 너자앰,True,True
+노잼,informal,nojam,guess,노잠,노잠 너잠,False,False
+존맛,korean,존맛,as typed,존맛,존맛,True,True
+존맛,official,jonmat,guess,존맏,존맏 존맛 존맜 전맏 전맛 전맜,False,True
+존맛,informal,zonmat,guess,,,False,False
+맛집,korean,맛집,as typed,맛집,맛집,True,True
+맛집,official,matjip,guess,맏집,맏집 맛집 맜집,False,True
+맛집,informal,matzip,guess,,,False,False
+먹방,korean,먹방,as typed,먹방,먹방,True,True
+먹방,official,meokbang,guess,먹방,먹방 메옥방 메억방 매옥방 매억방,True,True
+먹방,informal,mukbang,guess,묵방,묵방 믁방 먹방,False,True
+혼밥,korean,혼밥,as typed,혼밥,혼밥,True,True
+혼밥,official,honbap,guess,혼밥,혼밥 헌밥,True,True
+혼밥,informal,honbab,guess,혼밥,혼밥 헌밥,True,True
+혼술,korean,혼술,as typed,혼술,혼술,True,True
+혼술,official,honsul,guess,혼술,혼술 혼슬 헌술 헌슬 혼설 헌설,True,True
+혼술,informal,honsool,guess,혼소올,혼소올 혼소얼 혼서올 헌소올 혼서얼 헌소얼,False,False
+치맥,korean,치맥,as typed,치맥,치맥,True,True
+치맥,official,chimaek,guess,치맥,치맥 치마엑 침액 치마액 침아엑 침아액,True,True
+치맥,informal,chimac,guess,,,False,False
+소확행,korean,소확행,as typed,소확행,소확행,True,True
+소확행,official,sohwakhaeng,guess,소확행,소확행 서확행 소확하엥 소확하앵 서확하엥 서확하앵,True,True
+소확행,informal,sohwakhang,guess,소확항,소확항 서확항,False,False
+워라밸,korean,워라밸,as typed,워라밸,워라밸,True,True
+워라밸,official,worabael,guess,워라밸,워라밸 워라바엘 워랍앨 월아밸 워라바앨 워랍아엘,True,True
+워라밸,informal,worabal,guess,워라발,워라발 워랍알 월아발 월압알,False,False
+갓생,korean,갓생,as typed,갓생,갓생,True,True
+갓생,official,gatsaeng,guess,갇생,갇생 갓생 갔생 갇사엥 갓사엥 갔사엥,False,True
+갓생,informal,godsaeng,guess,곧생,곧생 걷생 곧사엥 곧사앵 걷사엥 걷사앵,False,False
+인싸,korean,인싸,as typed,인싸,인싸,True,True
+인싸,official,inssa,guess,인싸,인싸,True,True
+인싸,informal,insa,guess,인사,인사,False,False
+아싸,korean,아싸,as typed,아싸,아싸,True,True
+아싸,official,assa,guess,아싸,아싸 았아 앗사,True,True
+아싸,informal,ahssa,guess,,,False,False
+꼰대,korean,꼰대,as typed,꼰대,꼰대,True,True
+꼰대,official,kkondae,guess,꼰대,꼰대 껌대 꼰다에 꼰다애 껌다에 껌다애,True,True
+꼰대,informal,ggondae,guess,,,False,False
+얼죽아,korean,얼죽아,as typed,얼죽아,얼죽아,True,True
+얼죽아,official,eoljuga,guess,얼주가,얼주가 얼즈가 에올주가 얼죽아 에올즈가 에얼주가,False,True
+얼죽아,informal,uljuka,guess,울주카,울주카 울즈카 을주카 울죽아 을즈카 울주가,False,False
+엄친아,korean,엄친아,as typed,엄친아,엄친아,True,True
+엄친아,official,eomchina,guess,엄치나,엄치나 에옴치나 엄친아 에엄치나 애옴치나 에옴친아,False,True
+엄친아,informal,umchina,guess,움치나,움치나 음치나 움친아 음친아 엄치나 엄친아,False,True
+썸,korean,썸,as typed,썸,썸,True,True
+썸,official,sseom,guess,썸,썸 쏘옴 쏘엄 쌌옴 쌌엄,True,True
+썸,informal,ssum,guess,쑴,쑴 씀 썸,False,True
+심쾵,korean,심쾵,as typed,심쾵,심쾵,True,True
+심쾵,official,simkung,guess,심쾵,심쾵 심킁 심궁 심컨 심긍 심겅,True,True
+심쾵,informal,shimkung,guess,,,False,False
+멘붕,korean,멘붕,as typed,멘붕,멘붕,True,True
+멘붕,official,menbung,guess,멘붕,멘붕 멘빡 맨붕 맨빡 멘벙 맨벙,True,True
+멘붕,informal,menboong,guess,멘보옹,멘보옹 멘보엉 멘버옹 맨보옹 멘붕 멘버엉,False,True
+득템,korean,득템,as typed,득템,득템,True,True
+득템,official,deuktem,guess,득템,득템 득탬 데욱템 득뎀 데욱탬 데웅템,True,True
+득템,informal,duktem,guess,둑템,둑템 둑탬 득템 득탬 둑뎀 둑댐,False,True
+금사빠,korean,금사빠,as typed,금사빠,금사빠,True,True
+금사빠,official,geumsappa,guess,금사빠,금사빠 금삽파 게움사빠 게움삽파 금삽바 게음사빠,True,True
+금사빠,informal,gumsappa,guess,굼사빠,굼사빠 굼삽파 금사빠 금삽파 굼삽바 검사빠,False,True
+찐,korean,찐,as typed,찐,찐,True,True
+찐,official,jjin,guess,찐,찐,True,True
+찐,informal,zzin,guess,,,False,False
+솔까말,korean,솔까말,as typed,솔까말,솔까말,True,True
+솔까말,official,solkkamal,guess,솔까말,솔까말 설까말 솔깜알 설깜알,True,True
+솔까말,informal,solggamal,guess,,,False,False
+지못미,korean,지못미,as typed,지못미,지못미,True,True
+지못미,official,jimonmi,guess,지몬미,지몬미 지먼미 짐온미 짐언미,False,False
+지못미,informal,jimotmi,guess,지몯미,지몯미 지못미 지몼미 지먿미 지멋미 지멌미,False,True
+낄끼빠빠,korean,낄끼빠빠,as typed,낄끼빠빠,낄끼빠빠,True,True
+낄끼빠빠,official,kkilkkippappa,guess,낄끼빠빠,낄끼빠빠 낄끼빱파 낄낍파빠 낄낍팝파 낄끼빱바 낄낍바빠,True,True
+낄끼빠빠,informal,ggilggibbabba,guess,,,False,False
+불금,korean,불금,as typed,불금,불금,True,True
+불금,official,bulgeum,guess,불금,불금 블금 불게움 불게음 불개움 블게움,True,True
+불금,informal,bulgum,guess,불굼,불굼 불금 블굼 블금 불검 벌굼,False,True
+국룰,korean,국룰,as typed,국룰,국룰,True,True
+국룰,official,gungnul,guess,궁눌,궁눌 궁늘 긍눌 긍늘 궁널 겅눌,False,False
+국룰,informal,gukrul,guess,국룰,국룰 국를 극룰 극를 국럴 걱룰,True,True
+쨐다,korean,쨐다,as typed,쨐다,쨐다,True,True
+쨐다,official,jjeonda,guess,쨐다,쨐다 쩨온다 쩨언다 째온다 째언다,True,True
+쨐다,informal,jjunda,guess,쭌다,쭌다 쯘다 쨐다,False,True
+애교,korean,애교,as typed,애교,애교,True,True
+애교,official,aegyo,guess,애교,애교 애겨 아에교 액요 아에겨 아애교,True,True
+애교,informal,aekyo,guess,애쿄,애쿄 애켜 아에쿄 액요 아에켜 아애쿄,False,False
+막내,korean,막내,as typed,막내,막내,True,True
+막내,official,mangnae,guess,망내,망내 망나에 망나애,False,False
+막내,informal,maknae,guess,막내,막내 막나에 막나애,True,True
+언니,korean,언니,as typed,언니,언니,True,True
+언니,official,eonni,guess,언니,언니 에온니 에언니 애온니 애언니,True,True
+언니,informal,unnie,guess,운니에,운니에 운니 운니애 은니에 은니 은니애,False,False
+오빠,korean,오빠,as typed,오빠,오빠,True,True
+오빠,official,oppa,guess,오빠,오빠 옵파 어빠 업파 옵바 업바,True,True
+오빠,informal,obba,guess,옵바,옵바 업바,False,False
+댕댕이,korean,댕댕이,as typed,댕댕이,댕댕이,True,True
+댕댕이,official,daengdaengi,guess,댕댄기,댕댄기 다엥댄기 댕다엔기 댕댕이 다앵댄기 댕다앤기,False,True
+댕댕이,informal,dangdangi,guess,당단기,당단기 당당이,False,False
